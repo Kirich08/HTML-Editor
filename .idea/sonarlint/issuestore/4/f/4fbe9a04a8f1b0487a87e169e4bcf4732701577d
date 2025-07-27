@@ -1,0 +1,9 @@
+
+”
+java:S1301„"KReplace this "switch" statement by "if" statements to increase readability.(Ñ¸Òèüÿÿÿÿ8¹Ö¬÷û1J$d20592fb-cb5b-4767-8801-4bd767cbb288
+t
+java:S1948",Make "controller" transient or serializable.(š·Âëüÿÿÿÿ8ÓŞÊÇü1J$34e7424c-aa37-4ab9-a9e1-896304cc89d4
+v
+java:S1948".Make "undoListener" transient or serializable.(Æˆÿÿÿÿÿ8ÔŞÊÇü1J$b46b4769-93a5-400e-9c16-1324cd03a5af
+d	java:S131/""Add a default case to this switch.(êŠ­ï8ÆÖ¬÷û1J$aa791dd3-ac23-4b65-ae05-e7dcf2e68648
+j	java:S131„""Add a default case to this switch.(Ñ¸Òèüÿÿÿÿ8ËÖ¬÷û1J$f1fc9f70-a6cf-4bc0-80fb-4792bd75698b

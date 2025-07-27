@@ -1,0 +1,31 @@
+
+P
+ src/actions/SubscriptAction.java,d\5\d59604cd2e171dcf77d229ac3a9f22a21367dcf0
+K
+src/actions/RedoAction.java,2\d\2d39ce1619dee7f7aa5df23de276d8893acb20fb
+T
+$src/actions/StrikeThroughAction.java,5\e\5ea7e36a3415f65aa42679b794bdc61d5708c6a5
+R
+"src/actions/SuperscriptAction.java,5\7\57df436b760caabcfc03ab36f06f77fc5dfd57b1
+K
+src/actions/UndoAction.java,f\7\f76b622c40bcfa3e0bb697b99e2384fbdc471be6
+W
+'src/listeners/TextEditMenuListener.java,5\8\58725aa7bd982481061e87f9678c660e507a3414
+[
++src/listeners/TabbedPaneChangeListener.java,4\f\4fa04eb0eab0e09b2593ed2f8e7926797e4a83c9
+S
+#src/listeners/UndoMenuListener.java,5\f\5f2b78e972eef9889ee1f7a254e06915fefe8edf
+O
+src/listeners/UndoListener.java,c\f\cffcadb434ec88f73f60741b6206e6e4a17835e1
+P
+ src/listeners/FrameListener.java,b\a\bacf6947f167fb046d1bcfa2c0eba9513feb2458
+I
+src/other/Controller.java,3\e\3e2844577c7be190ad0978c9d1731bfcf51b096e
+O
+src/other/ExceptionHandler.java,c\9\c91de3bb5fa2d905b4d6f7be3b087178fb27b7f8
+M
+src/other/HTMLFileFilter.java,0\6\06d99ecb5820c39f82d8f9163ea2f8a03be2fab4
+I
+src/other/MenuHelper.java,9\0\90f2de21e500d783ed9f782f993f3213e89980e0
+C
+src/other/View.java,4\f\4fbe9a04a8f1b0487a87e169e4bcf4732701577d
